@@ -1,7 +1,7 @@
 url: https://teslam.in/.well-known/nodeinfo
-status: down
-code: 530
-responseTime: 51
-lastUpdated: 2026-12-11T15:46:52.038Z
+status: up
+code: 200
+responseTime: 672
+lastUpdated: 2026-12-11T15:54:52.580Z
 startTime: 2020-11-02T01:46:22.000Z
 generator: Upptime <https://github.com/upptime/upptime>
